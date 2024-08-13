@@ -18,8 +18,11 @@
 ![image](https://github.com/user-attachments/assets/4e6403fd-e2f7-4ba3-bb4a-e90bfc8b89aa)
 7. Docker restart
 ![image](https://github.com/user-attachments/assets/3d27aab8-f450-4a6e-8c70-f083eaa2c599)
-15. Run Flask Application
+15. Run Flask Application Locally
 ![image](https://github.com/user-attachments/assets/ce51571a-cd0a-46c0-b251-1321e2df91cf)
+15. Pulling the flask application and running it
+![running_flask_locally](https://github.com/user-attachments/assets/13b8c7e4-c472-443c-b1ed-f5052fe916f8)
+
 16. Running a AI model code
 ![image](https://github.com/user-attachments/assets/f4b8bfa7-621f-405c-950b-8805f47b8ae0)
 17. Docker file for ai model code
