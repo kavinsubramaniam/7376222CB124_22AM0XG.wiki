@@ -1,9 +1,9 @@
 1. Created Github, linkedin and dockerhub accounts.
 2. Installed the docker desktop.
-![image](https://github.com/user-attachments/assets/f9616ad0-8e7b-4996-9767-e36e864be49f)
+![image](https://github.com/user-attachments/assets/01b19b88-0399-40b6-b13e-cfe4112ac346)
 3. Installed the vs code and also installed python inside vs code.
-![image](https://github.com/user-attachments/assets/c7f0325f-e939-4277-a0a2-9d9536c91468)
-### DOCKER GENERAL COMMAND:9.
+![image](https://github.com/user-attachments/assets/c95a4f54-e551-43fa-a31a-2791db8b130e)
+### DOCKER GENERAL COMMAND:
 4. open the command prompt and executed the command docker version.
 ![image](https://github.com/user-attachments/assets/09922e40-76c9-4770-a1a9-90b3c30d318d)
 5. Executed the command docker info and docker system info. Both command perform similar steps.
