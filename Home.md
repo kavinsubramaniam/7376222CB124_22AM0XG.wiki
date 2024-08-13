@@ -5,23 +5,18 @@
 ![image](https://github.com/user-attachments/assets/c95a4f54-e551-43fa-a31a-2791db8b130e)
 ### DOCKER GENERAL COMMAND:
 4. open the command prompt and executed the command docker version.
-![image](https://github.com/user-attachments/assets/09922e40-76c9-4770-a1a9-90b3c30d318d)
-5. Executed the command docker info and docker system info. Both command perform similar steps.
-![image](https://github.com/user-attachments/assets/dc025053-2e14-4f29-9c12-e722410c6b22)
-![image](https://github.com/user-attachments/assets/51760dcc-864a-4412-8b05-675d109ccb39)
-6. Executed the command dockor --help
-### DOCKER REGISTRY COMMAND:
-![image](https://github.com/user-attachments/assets/2d42eb0b-3248-4041-89df-7bb4108f49fa)
-7. Executed login and logout command namely docker login and docker logout.
-![image](https://github.com/user-attachments/assets/78d115ce-508f-41db-81aa-1d3104538ae1)
-8. Executed docker search nginx
-![image](https://github.com/user-attachments/assets/4fd31db5-1c29-41cf-94a5-eeedc5686d44)
-9. Execute rmi anyimage
-10. docker ps
-11. docker ps-a
-12. docker rm container_id used to delete the container
-13. docker ps -a
-14. docker images
-15. docker rmi image_name
+![docker_images_cli](https://github.com/user-attachments/assets/894026d5-e610-4733-bc65-29502158153f)
+![docker_info_cli](https://github.com/user-attachments/assets/4518599b-8a1b-443c-a42e-8af49a16f0ce)
+![docker_login_logout_cli](https://github.com/user-attachments/assets/6bd9d958-f06f-46fa-9b54-3c09ce2f7c58)
+![docker_push](https://github.com/user-attachments/assets/4c36d86a-b28f-4901-b2da-42d5033e5f82)
+![docker_version_cli](https://github.com/user-attachments/assets/b8e7ecdc-46b9-4618-837f-4b215a201333)
+5.Installing Nginx and running it locally
+![image](https://github.com/user-attachments/assets/4d5afd7a-4506-4cc0-b678-6113cf07230c)
+![image](https://github.com/user-attachments/assets/3f1e8acb-305f-426d-b044-83b0c9df7359)
+![image](https://github.com/user-attachments/assets/aece89ca-6338-4916-b97e-28559fedb823)
+6. removing a container and an image using rm and rmi
+![image](https://github.com/user-attachments/assets/4e6403fd-e2f7-4ba3-bb4a-e90bfc8b89aa)
+7. Docker restart
+![image](https://github.com/user-attachments/assets/3d27aab8-f450-4a6e-8c70-f083eaa2c599)
 16. Run Flask Application
 ![image](https://github.com/user-attachments/assets/ce51571a-cd0a-46c0-b251-1321e2df91cf)
